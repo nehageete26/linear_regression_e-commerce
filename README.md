@@ -34,7 +34,7 @@ The dataset used is *Ecommerce Customers.csv*, which contains:
    - Split data into Train/Test sets.
    - Trained Linear Regression using scikit-learn.
 4. *Model Evaluation*
-   - Calculated R², MAE, MSE.
+   - Calculated R², MSE.
 5. *Prediction*
    - Predicted yearly spending for new customer data.
 
